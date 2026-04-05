@@ -1,0 +1,31 @@
+server:
+  port: 9090
+
+# Oracle Database Configuration
+spring:
+  messages:
+    basename: i18n/messages
+  datasource:
+    driver-class-name: oracle.jdbc.OracleDriver
+    url: jdbc:oracle:thin:@//localhost:1521/orclpdb
+    username: hr
+    password: hr
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+
+token:
+  secret: dgfhgfjhfsdGFJHGHFD@$#%$%dgfjkhExtraSecurePart12345
+  time: 24h
+
+
+springdoc:
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
+  api-docs:
+    enabled: true
+    path: /v3/api-docs
+
