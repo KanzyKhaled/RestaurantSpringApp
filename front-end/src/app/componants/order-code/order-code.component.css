@@ -1,0 +1,79 @@
+.order-confirmation {
+  max-width: 480px;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.order-confirmation__header {
+  background-color: #fea116;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.order-confirmation__icon {
+  font-size: 50px;
+  color: white;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.order-confirmation__title {
+  color: white;
+  font-size: 22px;
+  margin: 0;
+}
+
+.order-confirmation__body {
+  padding: 25px 30px;
+}
+
+.order-confirmation__row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-confirmation__row:last-child {
+  border-bottom: none;
+}
+
+.order-confirmation__label {
+  color: #888;
+  font-size: 14px;
+}
+
+.order-confirmation__value {
+  font-weight: bold;
+  color: #333;
+}
+
+.order-confirmation__value.price {
+  color: #fea116;
+  font-size: 18px;
+}
+
+.order-confirmation__footer {
+  padding: 20px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.order-confirmation__btn {
+  display: inline-block;
+  padding: 10px 30px;
+  background-color: #fea116;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.order-confirmation__btn:hover {
+  background-color: #e09a35;
+  color: white;
+}
