@@ -8,10 +8,10 @@ import org.springframework.boot.context.properties.EnableConfigurationProperties
 @SpringBootApplication
 @EnableConfigurationProperties
 @ConfigurationPropertiesScan
-public class trfgdfgResturantApplication {
+public class ResturantApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(ResturantApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(ResturantApplication.class, args);
+    }
 
 }

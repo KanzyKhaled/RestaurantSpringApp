@@ -9,6 +9,7 @@ import org.mapstruct.Mapping;
 public interface UserMapper {
     @Mapping(target = "orders", ignore = true)
     UserDto toUserDto(User user);
+    @Mapping(target = "orders", ignore = true)
     User toUser(UserDto dto);
 
 

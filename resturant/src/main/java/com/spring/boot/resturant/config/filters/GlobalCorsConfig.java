@@ -22,10 +22,10 @@ public class GlobalCorsConfig {
         config.setAllowCredentials(true);
 
         // Allow common headers
-//        config.addAllowedHeader("Content-Type");
-//        config.addAllowedHeader("Authorization");
+        config.addAllowedHeader("Content-Type");
+        config.addAllowedHeader("Authorization");
 //        config.addAllowedHeader("Accept");
-          config.addAllowedHeader("*");
+//          config.addAllowedHeader("*");
 
         // Allow HTTP methods
 //        config.addAllowedMethod("GET");

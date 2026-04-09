@@ -11,20 +11,14 @@ import java.util.List;
 @Getter
 @Setter
 public class OrderRequestDto {
-    @NotBlank(message = "not_empty.code")
+    @NotNull(message = "not_empty.userId")
+    private Long userId;
+
+    @NotNull(message = "not_empty.code")
     private String code;
-
-    @NotNull(message = "not_empty.totalPrice")
-    private Double totalPrice;
-
-    @NotNull(message = "not_empty.totalNumber")
-    private Integer totalNumber;
 
     @NotEmpty(message = "not_empty.productIds")
     private List<Long> productIds;
-
-    @NotNull(message = "not_empty.userId")
-    private Long userId;
 }
 
 

@@ -1,5 +1,6 @@
 package com.spring.boot.resturant.dto;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.Getter;
 import lombok.Setter;
@@ -16,6 +17,7 @@ public class OrderDto {
     private Double totalPrice;
     private Integer totalNumber;
     private List<ProductDto> products;
+    @JsonIgnore
     private UserDto user;
 
 }

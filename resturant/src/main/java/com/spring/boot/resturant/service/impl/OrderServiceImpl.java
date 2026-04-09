@@ -56,10 +56,16 @@ public class OrderServiceImpl implements OrderService {
     private Order buildOrder(OrderRequestDto dto, List<Product> products, User user) {
         Order order = new Order();
         order.setCode(dto.getCode());
-        order.setTotalPrice(dto.getTotalPrice());
-        order.setTotalNumber(dto.getTotalNumber());
         order.setProducts(products);
         order.setUser(user);
+
+        //  Calculate on backend
+        double totalPrice = products.stream()
+                .mapToDouble(Product::getPrice)
+                .sum();
+        order.setTotalPrice(totalPrice);
+        order.setTotalNumber(products.size());
+
         return order;
     }
 

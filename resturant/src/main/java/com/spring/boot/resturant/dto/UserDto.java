@@ -1,5 +1,6 @@
 package com.spring.boot.resturant.dto;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.spring.boot.resturant.model.ContactInfo;
 import com.spring.boot.resturant.model.Order;
@@ -33,5 +34,6 @@ public class UserDto {
     @NotEmpty(message = "not_empty.role")
     private Set<RoleDto> roles;
 
+    @JsonIgnore
     private List<OrderDto> orders;
 }
